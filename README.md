@@ -24,6 +24,8 @@
 |---|---|
 | [![جدول المباريات والنتائج](media/sports.jpg)](media/sports.jpg) | [![الإعدادات وتخصيص الواجهة](media/settings.jpg)](media/settings.jpg) |
 
+[حزمة الصور والفيديو والنصوص ZIP](https://jo97d.github.io/dopamine-iptv-releases/media/Dopamine-Press-Kit.zip) · [دليل المزايا بالعربية](media/features-ar.txt)
+
 ## المزايا والقوائم
 
 ### قوائمك من الهاتف أو الريموت
