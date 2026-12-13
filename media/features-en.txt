@@ -1,0 +1,77 @@
+Dopamine IPTV 1.0.0 Beta • Android TV 8.0+
+
+No subscription or preconfigured account is included. Promotional layouts use real artwork and broadcast previews from the app. Titles and channels are examples and depend on your source and access rights.
+
+1. Add a playlist
+
+Enter a name, server, username and password for Xtream Codes or paste an M3U playlist URL. Scan the on-screen QR code with a phone on the same Wi-Fi to type there. Rename, refresh, disable or re-enable saved playlists.
+
+2. Custom links and free channels
+
+Enter a supported streaming site URL and select the live, film or series sections to import. You can also opt into public channels grouped by topics such as Iraqi TV, news, kids and sport. Availability varies.
+
+3. Cinemana, movies and series
+
+On supported Iraqi networks, select Cinemana as a library source. Browse artwork and categories, read a synopsis, pick a season and episode, or save a title to My List.
+
+4. 3 TV themes
+
+Switch between Classic, Video and Studio in Appearance. Compare how each presents the featured title, artwork and selection accents.
+
+5. Navigation, posters and screensaver
+
+Move navigation to the top or side. Adjust poster size and choose whether to show titles, years and ratings. Reorder or hide sections and configure the screensaver.
+
+6. Show More
+
+Open Show More on a shelf to explore the rest of its titles in a grid. Choose traditional or full-screen mode and change poster size to fit more titles.
+
+7. Channel layout and TV guide
+
+Reorder groups and channels, show numbers and logos, wrap long names and preview a channel as you browse. Adjust EPG sources and timing, set reminders and use catch-up where supported.
+
+8. Up to 4 channels at once
+
+Add a channel to each pane and move focus with the remote to choose the audio. Performance depends on the TV decoder, bandwidth and simultaneous streams allowed by your provider.
+
+9. Picture from one channel, audio from another
+
+Keep the picture you prefer and select another channel as the commentary source. Adjust the audio offset to match the action. This may require another stream.
+
+10. External commentary
+
+Browse Anis FM and FoXFM when available, enter an audio URL, add an audio subscription or import M3U. Advance or delay the selected commentary to match the picture.
+
+11. Find subtitles across providers
+
+Search for a film or episode in your preferred language using OpenSubtitles, YIFY, Subf2m, SubDL and SubSource. Choose a release that matches your copy. Results vary and some providers require an API key.
+
+12. Subtitle styling and timing
+
+Switch available tracks and adjust font, size, colour, background and position. Correct the delay when dialogue and text drift apart.
+
+13. Seek previews
+
+Scrub through thumbnails where supported before committing to a seek. Change playback speed or audio track, tune buffering or choose an external player.
+
+14. Fixtures and scores
+
+Pick a date and filter live, upcoming or finished matches. Follow favourites and results as data becomes available. The schedule does not include broadcast access.
+
+15. Search across playlists
+
+Find channels, films and series from one search and identify their source. Use favourites, history and most watched to get back to a channel quickly.
+
+16. Continue Watching and My List
+
+Return to a film or episode from its saved position. Check your progress on the shelf and keep future picks in My List.
+
+17. Remote and parental controls
+
+Choose Arabic or English, review remote shortcuts and use a parental PIN to restrict access.
+
+18. Backup and updates
+
+Export and restore a backup. Check Settings → About → Check for updates. Review both versions and the release notes. Update now, or choose Remind me later to see the prompt next time you open the app. If Android asks, allow this source and confirm the signed upgrade in place.
+
+https://jo97d.github.io/dopamine-iptv-releases/?lang=en
