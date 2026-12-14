@@ -1,8 +1,12 @@
-# Dopamine IPTV • 1.0.0 Beta
+# Dopamine IPTV • 1.0.1 Beta
 
 [![Dopamine IPTV](media/cover.jpg)](https://jo97d.github.io/dopamine-iptv-releases/)
 
-[العربية](https://jo97d.github.io/dopamine-iptv-releases/) · [English](https://jo97d.github.io/dopamine-iptv-releases/?lang=en) · [APK ↓](https://github.com/Jo97d/dopamine-iptv-releases/releases/download/v1.0.0/Dopamine-6.apk) · [فيديو العرض / Trailer](https://jo97d.github.io/dopamine-iptv-releases/#film) · [Press kit](media/Dopamine-Press-Kit.zip) · [Release notes](https://github.com/Jo97d/dopamine-iptv-releases/releases/tag/v1.0.0)
+[العربية](https://jo97d.github.io/dopamine-iptv-releases/) · [English](https://jo97d.github.io/dopamine-iptv-releases/?lang=en) · [APK ↓](https://github.com/Jo97d/dopamine-iptv-releases/releases/download/v1.0.1/Dopamine-7.apk) · [فيديو العرض / Trailer](https://jo97d.github.io/dopamine-iptv-releases/#film) · [Press kit](media/Dopamine-Press-Kit.zip) · [Release notes](https://github.com/Jo97d/dopamine-iptv-releases/releases/tag/v1.0.1)
+
+> نسخة Beta تجريبية قيد التطوير. قد تظهر أخطاء أو يختلف الأداء حسب الجهاز.
+
+**كود Downloader:** 1096400 · [الرابط المختصر](https://aftv.news/1096400) · [سجل التحديث الكامل](https://jo97d.github.io/dopamine-iptv-releases/whats-new-1.0.1.html)
 
 مشغّل لأجهزة Android TV وGoogle TV يجمع البث والأفلام والمسلسلات في واجهة تتحكّم بها بالريموت.
 
@@ -181,8 +185,8 @@ Export and restore a backup. Check Settings → About → Check for updates. Rev
 ## التحقق من النسخة
 
 - Android TV 8.0+ • ARMv7 / ARM64 / x86 / x86_64
-- `app.iptv` • `versionCode 6` • `Dopamine-6.apk`
-- SHA-256 `48ca10494f1a5c1c0d175cd6935c3e31cf4f951c41293348cc3100bfbcb7f4d8`
+- `app.iptv` • `versionCode 7` • `Dopamine-7.apk`
+- SHA-256 `a05ff7c6219b4024b83aef62e0a3cc91821e5a720a7ef3a1df4342bef87e4f0d`
 
 هذا المستودع مخصّص للتوزيع وصفحة العرض. للتثبيت اختر ملف APK من الإصدار.
 
