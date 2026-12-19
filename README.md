@@ -2,6 +2,8 @@
 
 [تحميل التطبيق · Download APK](https://github.com/Jo97d/dopamine-iptv-releases/releases/download/v1.0.0/Dopamine-12.apk) · [الموقع](https://jo97d.github.io/dopamine-iptv-releases/) · [English](https://jo97d.github.io/dopamine-iptv-releases/?lang=en)
 
+للتحميل على التلفاز، افتح تطبيق Downloader واكتب الكود 1403476 ثم اضغط Go.
+
 السلام عليكم إخوان، بعد قرابة سنة من الشغل، اليوم أطلق أول إصدار رسمي من Dopamine لشاشات Android TV وGoogle TV.
 
 أكثر شي كنت أفتقده وأنا أتابع مباراة هو حرية اختيار الصورة والصوت كل واحد من مكان. هسه تگدر تشوف المباراة من القناة اللي صورتها أوضح وتسمع المعلّق اللي تحبه من قناة ثانية. وإذا تزامنت المباريات، تگدر تفتح لحد أربع قنوات بنفس الشاشة.
