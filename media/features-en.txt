@@ -1,77 +1,81 @@
-Dopamine IPTV 1.0.0 Beta • Android TV 8.0+
+Dopamine v1.0.0 · Android TV 8.0+ · Google TV
 
-No subscription or preconfigured account is included. Promotional layouts use real artwork and broadcast previews from the app. Titles and channels are examples and depend on your source and access rights.
+1. One library for your playlists
 
-1. Add a playlist
+Add M3U, Xtream Codes, JSON, Stremio or a custom source. Scan the QR code and type on a phone on the same network. Edit, pause or reactivate individual playlists.
 
-Enter a name, server, username and password for Xtream Codes or paste an M3U playlist URL. Scan the on-screen QR code with a phone on the same Wi-Fi to type there. Rename, refresh, disable or re-enable saved playlists.
+2. Choose what to bring in
 
-2. Custom links and free channels
+Combine live TV, films and series from multiple sources. Add Cinemana on supported Earthlink networks.
 
-Enter a supported streaming site URL and select the live, film or series sections to import. You can also opt into public channels grouped by topics such as Iraqi TV, news, kids and sport. Availability varies.
+3. Explore a title
 
-3. Cinemana, movies and series
+Browse the synopsis, cast and related titles. See original logos and localized details where available, and compare versions of a title on your server.
 
-On supported Iraqi networks, select Cinemana as a library source. Browse artwork and categories, read a synopsis, pick a season and episode, or save a title to My List.
+4. Choose where to start
 
-4. 3 TV themes
+Open straight into your favourite section. Switch themes and choose how lists appear on your TV.
 
-Switch between Classic, Video and Studio in Appearance. Compare how each presents the featured title, artwork and selection accents.
+5. Make the home screen yours
 
-5. Navigation, posters and screensaver
+Adjust navigation, posters and the screensaver. Browse previews and recommendations based on your viewing history.
 
-Move navigation to the top or side. Adjust poster size and choose whether to show titles, years and ratings. Reorder or hide sections and configure the screensaver.
+6. Narrow down a large library
 
-6. Show More
+Open Show More for a poster grid. Filter by release year, language or date added.
 
-Open Show More on a shelf to explore the rest of its titles in a grid. Choose traditional or full-screen mode and change poster size to fit more titles.
+7. Your own channel guide
 
-7. Channel layout and TV guide
+Build channel groups, rename, move or hide them. Check the guide and replay earlier programmes on channels with Catch Up.
 
-Reorder groups and channels, show numbers and logos, wrap long names and preview a channel as you browse. Adjust EPG sources and timing, set reminders and use catch-up where supported.
+8. Up to four channels together
 
-8. Up to 4 channels at once
+When matches overlap, split the screen and watch up to four feeds at once, subject to device capacity and source limits.
 
-Add a channel to each pane and move focus with the remote to choose the audio. Performance depends on the TV decoder, bandwidth and simultaneous streams allowed by your provider.
+9. Choose the picture and commentary separately
 
-9. Picture from one channel, audio from another
-
-Keep the picture you prefer and select another channel as the commentary source. Adjust the audio offset to match the action. This may require another stream.
+Keep the sharpest picture and switch to commentary from a second channel. Shift the audio until the whistle matches the action.
 
 10. External commentary
 
-Browse Anis FM and FoXFM when available, enter an audio URL, add an audio subscription or import M3U. Advance or delay the selected commentary to match the picture.
+Listen to Anis or FoXFM when available, or import an audio link or M3U playlist. Mute the original track when using a separate audio app.
 
-11. Find subtitles across providers
+11. Search subtitle providers
 
-Search for a film or episode in your preferred language using OpenSubtitles, YIFY, Subf2m, SubDL and SubSource. Choose a release that matches your copy. Results vary and some providers require an API key.
+Find subtitles on OpenSubtitles, YIFY, Subf2m, SubDL and SubSource. Results vary by language and service availability.
 
-12. Subtitle styling and timing
+12. Fine-tune the subtitles
 
-Switch available tracks and adjust font, size, colour, background and position. Correct the delay when dialogue and text drift apart.
+Set the font, size, colour and position. Adjust timing during playback if captions lead or lag behind the dialogue.
 
-13. Seek previews
+13. Preview before you seek
 
-Scrub through thumbnails where supported before committing to a seek. Change playback speed or audio track, tune buffering or choose an external player.
+Preview scenes on the timeline while seeking through supported videos. Long-press a poster for playback options including an external player.
 
-14. Fixtures and scores
+14. Find today’s match
 
-Pick a date and filter live, upcoming or finished matches. Follow favourites and results as data becomes available. The schedule does not include broadcast access.
+Look up kick-off times, scores and available broadcasters. Pick another date to check earlier results or upcoming fixtures.
 
-15. Search across playlists
+15. Remember the actor but not the title?
 
-Find channels, films and series from one search and identify their source. Use favourites, history and most watched to get back to a channel quickly.
+Search by cast or crew, or try the title in another language. Look up The Godfather in English or Arabic.
 
-16. Continue Watching and My List
+16. Pick up where you left off
 
-Return to a film or episode from its saved position. Check your progress on the shelf and keep future picks in My List.
+Save picks to My List and resume an episode at the exact point you left it. Browse separate viewing histories and your most watched channels.
 
-17. Remote and parental controls
+17. Download and record
 
-Choose Arabic or English, review remote shortcuts and use a parental PIN to restrict access.
+Download supported titles for offline viewing. Where permitted, save channel recordings to Downloads or device storage.
 
-18. Backup and updates
+18. Family viewing controls
 
-Export and restore a backup. Check Settings → About → Check for updates. Review both versions and the release notes. Update now, or choose Remind me later to see the prompt next time you open the app. If Android asks, allow this source and confirm the signed upgrade in place.
+Protect sections with a PIN. Enable intro skipping or skip sensitive scenes when timing data is available.
 
-https://jo97d.github.io/dopamine-iptv-releases/?lang=en
+19. Move your setup to another TV
+
+Choose which channel positions, names and settings to back up, then restore them on another TV.
+
+20. Update from the TV
+
+Review highlights when notified. For a manual check go to Settings, About, Check for updates. Install over your existing version.
