@@ -187,6 +187,6 @@ Review highlights when notified. For a manual check go to Settings, About, Check
 
 ## التحقق من النسخة
 
-Android TV 8.0+ · Google TV · app.iptv · versionCode 13 · Dopamine-13.apk
+Android TV 8.0+ · Google TV · app.iptv · Dopamine v1.0.1
 
 SHA-256 `60505cdefca49caa745fa53f952568f9f7f748ee8c2263939a6d2a9c1b90485b`
