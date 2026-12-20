@@ -1,8 +1,8 @@
-# Dopamine v1.0.0
+# Dopamine v1.0.1
 
-[تحميل التطبيق · Download APK](https://github.com/Jo97d/dopamine-iptv-releases/releases/download/v1.0.0/Dopamine-12.apk) · [الموقع](https://jo97d.github.io/dopamine-iptv-releases/) · [English](https://jo97d.github.io/dopamine-iptv-releases/?lang=en)
+[تحميل التطبيق · Download APK](https://github.com/Jo97d/dopamine-iptv-releases/releases/download/v1.0.1/Dopamine-13.apk) · [الموقع](https://jo97d.github.io/dopamine-iptv-releases/) · [English](https://jo97d.github.io/dopamine-iptv-releases/?lang=en)
 
-للتحميل على التلفاز، افتح تطبيق Downloader واكتب الكود 1403476 ثم اضغط Go.
+للتحميل على التلفاز، افتح تطبيق Downloader واكتب الكود 7975395 ثم اضغط Go.
 
 السلام عليكم إخوان، بعد قرابة سنة من الشغل، اليوم أطلق أول إصدار رسمي من Dopamine لشاشات Android TV وGoogle TV.
 
@@ -187,6 +187,6 @@ Review highlights when notified. For a manual check go to Settings, About, Check
 
 ## التحقق من النسخة
 
-Android TV 8.0+ · Google TV · app.iptv · versionCode 12 · Dopamine-12.apk
+Android TV 8.0+ · Google TV · app.iptv · versionCode 13 · Dopamine-13.apk
 
-SHA-256 `ef55d66ee15848e27b77c09407dad240e719e5a12285384c62fb8016dfb4483f`
+SHA-256 `60505cdefca49caa745fa53f952568f9f7f748ee8c2263939a6d2a9c1b90485b`
